@@ -1,5 +1,6 @@
 # jupyter-rsession-proxy
 
+[![PyPI Version](https://img.shields.io/pypi/v/jupyter-rsession-proxy)](https://pypi.org/project/jupyter-rsession-proxy/)
 [![Test JupyterLab](https://github.com/jupyterhub/jupyter-rsession-proxy/actions/workflows/test-jupyterlab.yaml/badge.svg)](https://github.com/jupyterhub/jupyter-rsession-proxy/actions/workflows/test-jupyterlab.yaml)
 [![Test JupyterHub](https://github.com/jupyterhub/jupyter-rsession-proxy/actions/workflows/test-jupyterhub.yaml/badge.svg)](https://github.com/jupyterhub/jupyter-rsession-proxy/actions/workflows/test-jupyterhub.yaml)
 
